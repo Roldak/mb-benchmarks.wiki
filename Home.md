@@ -9,7 +9,7 @@ Java HotSpot(TM) Client VM warning: ignoring option MaxPermSize=256m; support wa
 >
 ```
 
-you can now choose with benchmark to run by typing `project` followed by the name of the benchmark, then `run`.
+you can now choose which benchmark to run by typing the `project` command followed by the name of the benchmark, and then `run`.
 For example, type the following commands in order to run the `MbArrays` benchmark : 
 ```
 > project mbarrays
