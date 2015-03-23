@@ -22,3 +22,15 @@ For example, type the following commands in order to run the `mbarrays` benchmar
 Here are the possible benchmarks that you can run : 
 
 1. `mbarrays` : This benchmarks tries to perform the maximum of read and write operations on both raw `Arrays` and `MbArrays`.
+
+## Results on my machine
+
+Following are the results that I obtained running the benchmarks on this configuration.
+
+* Intel Core i7-4500U (@ 2.95 GHz when running the benchmarks).
+* 8 GB of RAM.
+* Windows 8 64bits.
+
+1. `mbarrays`.
+     * `Array` :  ~715 milliseconds per loop iteration
+     * `MbArray` : ~1130 milliseconds per loop iteration
