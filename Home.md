@@ -40,7 +40,7 @@ The following results are obtained by running the benchmarks with the above conf
 1. `mbarrays`.
      * `Array` :  ~715 milliseconds per loop iteration
      * `MbArray` : ~1130 milliseconds per loop iteration
-2. `mergesort-no-mb`.
+2. `mergesort-no-mb`. (results are in milliseconds)
 
     | Array Size    | Array[Int]  |  Array[Any] | Array with ClassTag  |
     | ------------- |-------------|-------------|----------------------|
@@ -48,10 +48,27 @@ The following results are obtained by running the benchmarks with the above conf
     | 1'000'000     | 489.01      | 1313.53     | 1773.44              |
     | 3'000'000     | 2062.65     | 5835.73     | 5843.34              |
 
-3. `mergesort-mb`.
+3. `mergesort-mb`. (results are in milliseconds)
 
     | Array Size    | Array[Int]  |  Array[Any] | Array with ClassTag  | MbArray  |
     | ------------- |-------------|-------------|----------------------| ---------|
-    | 500'000       | 571.26      | 884.72      | 1159.76	       | 920.25   |
-    | 1'000'000     | 1328.40     | 2003.25     | 2345.36              | 1792.28  |
-    | 3'000'000     | 3815.04     | 6696.98     | 7480.00              | 5888.77  |
+    | 500'000       | 572.25      | 920.93      | 1109.38	       | 1064.15  |
+    | 1'000'000     | 1116.72     | 1930.55     | 2329.23              | 1905.74  |
+    | 3'000'000     | 3851.57     | 6743.70     | 7603.63              | 6054.90  |
+
+4. `mergesort-comp-no-mb`. (results are in milliseconds)
+
+    | Array Size    | Array[Int]  |  Array[Any] | Array with ClassTag  |
+    | ------------- |-------------|-------------|----------------------|
+    | 500'000       | 884.38      | 578.26      | 807.13	       |
+    | 1'000'000     | 1426.33     | 1321.37     | 1672.21              |
+    | 3'000'000     | 5098.76     | 4620.42     | 5342.82              |
+
+5. `mergesort-comp-mb`. (results are in milliseconds)
+
+
+    | Array Size    | Array[Int]  |  Array[Any] | Array with ClassTag  | MbArray  |
+    | ------------- |-------------|-------------|----------------------| ---------|
+    | 500'000       | 869.19      | 912.92      | 985.66	       | 901.53   |
+    | 1'000'000     | 1984.67     | 1720.96     | 2180.09              | 1793.68  |
+    | 3'000'000     | 6554.13     | 6090.91     | 6704.58              | 5764.01  |
