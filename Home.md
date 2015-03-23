@@ -22,7 +22,7 @@ For example, type the following commands in order to run the `mbarrays` benchmar
 Here are the possible benchmarks that you can run : 
 
 1. `mbarrays` : This benchmark tries to perform the maximum of read and write operations on both raw `Arrays` and `MbArrays`.
-2. `mergesort-no-mb" : This is a classic mergesort benchmark using different implementation all based on raw arrays.
+2. `mergesort-no-mb` : This is a classic mergesort benchmark using different implementation all based on raw arrays.
 3. `mergesort-mb" : This is the same benchmark as above, except that it uses `MbArray` with the `Miniboxing` plugin.
 
 ## Results on my machine
