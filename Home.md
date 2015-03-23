@@ -40,3 +40,18 @@ The following results are obtained by running the benchmarks with the above conf
 1. `mbarrays`.
      * `Array` :  ~715 milliseconds per loop iteration
      * `MbArray` : ~1130 milliseconds per loop iteration
+2. `mergesort-no-mb`.
+
+    | Array Size    | Array[Int]  |  Array[Any] | Array with ClassTag  |
+    | ------------- |-------------|-------------|----------------------|
+    | 500'000       | 256.35      | 605.41      | 887.96	       |
+    | 1'000'000     | 489.01      | 1313.53     | 1773.44              |
+    | 3'000'000     | 2062.65     | 5835.73     | 5843.34              |
+
+3. `mergesort-mb`.
+
+    | Array Size    | Array[Int]  |  Array[Any] | Array with ClassTag  | MbArray  |
+    | ------------- |-------------|-------------|----------------------| ---------|
+    | 500'000       | 571.26      | 884.72      | 1159.76	       | 920.25   |
+    | 1'000'000     | 1328.40     | 2003.25     | 2345.36              | 1792.28  |
+    | 3'000'000     | 3815.04     | 6696.98     | 7480.00              | 5888.77  |
