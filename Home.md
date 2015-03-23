@@ -19,4 +19,6 @@ For example, type the following commands in order to run the `MbArrays` benchmar
 
 ## Description of the benchmarks
 
-1. This benchmarks tries to perform the maximum of read and write operations on both raw Arrays and MbArrays.
+Here are the possible benchmarks that you can run : 
+
+1. `mbarrays` : This benchmarks tries to perform the maximum of read and write operations on both raw `Arrays` and `MbArrays`.
