@@ -23,7 +23,7 @@ Here are the possible benchmarks that you can run :
 
 1. `mbarrays` : This benchmark tries to perform the maximum of read and write operations on both raw `Arrays` and `MbArrays`.
 2. `mergesort-no-mb` : This is a classic mergesort benchmark using different implementation all based on raw arrays.
-3. `mergesort-mb" : This is the same benchmark as above, except that it uses `MbArray` with the `Miniboxing` plugin.
+3. `mergesort-mb` : This is the same benchmark as above, except that it uses `MbArray` with the `Miniboxing` plugin.
 4. `mergesort-comp-no-mb` : Same mergesort as 2, except it uses a custom Comparator object instead of scala functions to abstract over the comparison operations.
 5. `mergesort-comp-mb` : same as above, but uses `MbArray` with the `Miniboxing`plugin.
 
