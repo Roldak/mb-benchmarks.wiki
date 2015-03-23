@@ -1,6 +1,6 @@
 ## Running the Benchmarks
 
-After having cloned the repository, move to its root and run the following commands : 
+After having cloned the repository, move to its root and simply run `sbt` : 
 ```
 /path/to/repository/>sbt
 Java HotSpot(TM) Client VM warning: ignoring option MaxPermSize=256m; support was removed in 8.0
