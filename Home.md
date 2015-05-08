@@ -60,7 +60,7 @@ The following results are obtained by running the benchmarks with the above conf
 
     | Array Size    | Array[Int]  |  Array[Any] | Array with ClassTag  |
     | ------------- |-------------|-------------|----------------------|
-    | 500'000       | 738.49   <font color="green"> TEST </font>   | 460.81      | 849.77	       |
+    | 500'000       | 738.49      | 460.81      | 849.77	       |
     | 1'000'000     | 1454.07     | 1128.43     | 1575.86              |
     | 3'000'000     | 4333.04     | 3936.09     | 5219.20              |
 
