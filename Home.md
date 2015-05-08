@@ -44,7 +44,7 @@ The following results are obtained by running the benchmarks with the above conf
 
     | Array Size    | Array[Int]  |  Array[Any] | Array with ClassTag  |
     | ------------- |-------------|-------------|----------------------|
-    | 500'000       | 132.85      | 487.64      | 856.55	       |
+    | 500'000       | 132.85      | 487.64      | 766.07	       |
     | 1'000'000     | 309.39      | 1134.16     | 1639.08              |
     | 3'000'000     | 855.28      | 4110.89     | 5349.12              |
 
